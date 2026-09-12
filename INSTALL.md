@@ -36,7 +36,7 @@ https://github.com/aseprite/aseprite/releases
 Or you can clone the repository and all its submodules using the
 following command:
 
-    git clone --recursive https://github.com/aseprite/aseprite.git
+    git clone --recursive https://github.com/hiep-ngo/aseprite.git
 
 To update an existing clone you can use the following commands:
 
